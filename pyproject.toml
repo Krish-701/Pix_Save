@@ -1,0 +1,14 @@
+[project]
+name = "pix-save"
+description = "ComfyUI custom nodes for downloading images, videos, latents, and masks directly to your local PC from cloud ComfyUI instances."
+version = "1.0.0"
+license = {text = "MIT"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/yourusername/pix-save"
+
+[tool.comfy]
+PublisherId = "your-publisher-id"
+DisplayName = "Pix Save - Local Download Nodes"
+Icon = ""
